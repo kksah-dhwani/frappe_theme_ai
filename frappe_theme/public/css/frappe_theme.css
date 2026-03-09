@@ -1,0 +1,108 @@
+.layout-main {
+    max-width: 2100px !important;
+}
+
+.page-head.container {
+    max-width: 2100px !important;
+    padding-left: 0px 0px !important;
+    padding-right: 0px 0px !important;
+}
+
+.page-head .container {
+    max-width: 2100px !important;
+    padding-left: 0px 0px !important;
+    padding-right: 0px 0px !important;
+}
+
+.section-body {
+    max-width: 2100px !important;
+    padding-left: 0px 0px !important;
+    padding-right: 0px 0px !important;
+}
+
+
+.section-head {
+    max-width: 2100px !important;
+    padding-left: 0px 0px !important;
+    padding-right: 0px 0px !important;
+}
+
+.page-title {
+    padding-left: 0px 0px !important;
+    padding-right: 0px 0px !important;
+}
+
+.form-section.card-section {
+    padding-left: 0px 0px !important;
+    padding-right: 0px 0px !important;
+}
+
+.form-section {
+    padding-top: 0px !important;
+    padding-bottom: 0px !important;
+}
+
+.custom-logo {
+    display: flex;
+    align-items: center;
+    margin-right: 15px;
+}
+
+.custom-logo img {
+    width: auto;
+    object-fit: contain;
+}
+
+@media (max-width: 768px) {
+    .custom-logo {
+        display: none;
+    }
+}
+
+/* Smooth sidebar transitions */
+.standard-sidebar-item {
+    transition: all 0.3s ease !important;
+}
+
+.standard-sidebar-item .item-anchor {
+    transition: all 0.3s ease !important;
+}
+
+/* Smooth dropdown transitions for child items */
+.sidebar-child-item.nested-container {
+    transition: max-height 0.4s ease, opacity 0.4s ease, padding 0.4s ease !important;
+    overflow: hidden;
+}
+
+.sidebar-child-item.nested-container.hidden {
+    max-height: 0 !important;
+    opacity: 0;
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+}
+
+.sidebar-child-item.nested-container:not(.hidden) {
+    max-height: 300px !important;
+    opacity: 1;
+}
+
+/* Smooth icon rotation for dropdown arrows */
+.drop-icon svg {
+    transition: transform 0.3s ease !important;
+}
+
+.sidebar-item-label {
+    transition: all 0.3s ease !important;
+}
+
+.sidebar-item-icon svg {
+    transition: all 0.3s ease !important;
+}
+
+.modal-header {
+    flex-wrap: wrap !important;
+}
+
+.modal-header > #sva-dt-error-message {
+    flex: 0 0 100% !important;
+}

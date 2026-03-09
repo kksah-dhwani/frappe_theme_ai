@@ -1,0 +1,98 @@
+{
+  "actions": [],
+  "autoname": "format:MSG-{YYYY}-{#####}",
+  "creation": "2024-01-01 00:00:00.000000",
+  "doctype": "DocType",
+  "editable_grid": 1,
+  "engine": "InnoDB",
+  "field_order": [
+    "parent_chat",
+    "role",
+    "idx",
+    "col_break_1",
+    "timestamp",
+    "attachments",
+    "section_break_content",
+    "content"
+  ],
+  "fields": [
+    {
+      "fieldname": "parent_chat",
+      "fieldtype": "Link",
+      "label": "Chat",
+      "options": "CP Chat",
+      "reqd": 1,
+      "in_list_view": 1,
+      "search_index": 1
+    },
+    {
+      "fieldname": "role",
+      "fieldtype": "Select",
+      "label": "Role",
+      "options": "user\nassistant",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "idx",
+      "fieldtype": "Int",
+      "label": "Order",
+      "default": 0
+    },
+    {
+      "fieldname": "col_break_1",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "timestamp",
+      "fieldtype": "Datetime",
+      "label": "Timestamp",
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "attachments",
+      "fieldtype": "Code",
+      "label": "Attachments (JSON)",
+      "options": "JSON"
+    },
+    {
+      "fieldname": "section_break_content",
+      "fieldtype": "Section Break",
+      "label": "Content"
+    },
+    {
+      "fieldname": "content",
+      "fieldtype": "Long Text",
+      "label": "Content",
+      "reqd": 1
+    }
+  ],
+  "links": [],
+  "modified": "2024-01-01 00:00:00.000000",
+  "modified_by": "Administrator",
+  "module": "Frappe Theme",
+  "name": "CP Chat Message",
+  "naming_rule": "Expression",
+  "owner": "Administrator",
+  "permissions": [
+    {
+      "create": 1,
+      "delete": 1,
+      "read": 1,
+      "role": "System Manager",
+      "write": 1
+    },
+    {
+      "create": 1,
+      "delete": 1,
+      "read": 1,
+      "role": "All",
+      "write": 1,
+      "if_owner": 1
+    }
+  ],
+  "sort_field": "idx",
+  "sort_order": "ASC",
+  "states": [],
+  "title_field": "role"
+}
